@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leaderboard | Plus 2 Business Studies Onam Prep</title>
+  <meta name="description" content="Track your Plus 2 Business Studies practice scores on a local leaderboard sorted by rank.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body data-root-depth="0" class="bg-slate-50 text-slate-900 min-h-screen flex flex-col">
+  <div id="site-header"></div>
+
+  <main class="flex-1 max-w-5xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-10">
+    <div class="md:flex md:items-end md:justify-between mb-8">
+      <div>
+        <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900">Leaderboard</h1>
+        <p class="mt-2 text-slate-600">Scores are saved in your browser's localStorage. Compete with yourself or friends using the same device.</p>
+      </div>
+      <a href="./practice.html" class="mt-4 md:mt-0 inline-flex items-center bg-emerald-700 hover:bg-emerald-800 text-white font-bold px-5 py-2.5 rounded-xl transition">
+        Take a test
+      </a>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-6 mb-6">
+      <div class="flex flex-wrap items-center gap-4">
+        <label for="leaderboard-filter" class="text-sm font-semibold text-slate-700">Filter by chapter:</label>
+        <select id="leaderboard-filter" class="border border-slate-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+          <option value="all">All chapters</option>
+          <option value="1">Chapter 1</option>
+          <option value="2">Chapter 2</option>
+          <option value="3">Chapter 3</option>
+          <option value="4">Chapter 4</option>
+          <option value="5">Chapter 5</option>
+        </select>
+        <button id="clear-leaderboard" class="ml-auto text-rose-600 hover:text-rose-800 font-medium text-sm">Clear all scores</button>
+      </div>
+    </div>
+
+    <div id="leaderboard-list" class="bg-white rounded-2xl shadow-sm border border-slate-100 p-6">
+      <!-- Populated by app.js -->
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

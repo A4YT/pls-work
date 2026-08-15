@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources | Plus 2 Business Studies Onam Prep</title>
+  <meta name="description" content="Download study notes, question banks and answer keys for Plus 2 Business Studies Onam exam preparation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body data-root-depth="0" class="bg-slate-50 text-slate-900 min-h-screen flex flex-col">
+  <div id="site-header"></div>
+
+  <main class="flex-1 max-w-5xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-10">
+    <div class="mb-8">
+      <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900">Resources</h1>
+      <p class="mt-2 text-slate-600">Downloadable study materials and quick links to every chapter.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <!-- Download question bank -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-6 md:p-8 study-card">
+        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl mb-4">📥</div>
+        <h2 class="text-xl font-bold text-slate-900">Question Bank (JSON)</h2>
+        <p class="mt-2 text-slate-600">Download the full set of more than 1,000 questions with answers, explanations, marks and difficulty levels.</p>
+        <button id="download-bank" class="mt-5 inline-flex items-center bg-emerald-700 hover:bg-emerald-800 text-white font-semibold px-5 py-2.5 rounded-lg transition">
+          Download JSON
+        </button>
+      </div>
+
+      <!-- Chapter notes -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-6 md:p-8 study-card">
+        <div class="w-12 h-12 rounded-xl bg-teal-100 text-teal-700 flex items-center justify-center text-2xl mb-4">📖</div>
+        <h2 class="text-xl font-bold text-slate-900">Chapter Study Notes</h2>
+        <p class="mt-2 text-slate-600">Concise notes, important definitions and exam tips for each chapter.</p>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li><a href="./chapters/chapter1.html" class="text-emerald-700 hover:underline font-medium">Chapter 1: Nature and Significance of Management</a></li>
+          <li><a href="./chapters/chapter2.html" class="text-emerald-700 hover:underline font-medium">Chapter 2: Principles of Management</a></li>
+          <li><a href="./chapters/chapter3.html" class="text-emerald-700 hover:underline font-medium">Chapter 3: Business Environment</a></li>
+          <li><a href="./chapters/chapter4.html" class="text-emerald-700 hover:underline font-medium">Chapter 4: Planning</a></li>
+          <li><a href="./chapters/chapter5.html" class="text-emerald-700 hover:underline font-medium">Chapter 5: Organising</a></li>
+        </ul>
+      </div>
+
+      <!-- Marking scheme -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-6 md:p-8 study-card">
+        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl mb-4">📝</div>
+        <h2 class="text-xl font-bold text-slate-900">Onam Marking Scheme</h2>
+        <p class="mt-2 text-slate-600">Questions in this site follow the standard Onam pattern used in the Kerala Plus 2 Business Studies paper.</p>
+        <table class="w-full mt-4 text-sm mark-table">
+          <thead>
+            <tr><th>Type</th><th class="text-right">Marks</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Objective (MCQ / True-False / Fill blanks)</td><td class="text-right font-semibold">1</td></tr>
+            <tr><td>Short answer</td><td class="text-right font-semibold">2</td></tr>
+            <tr><td>Brief answer</td><td class="text-right font-semibold">3</td></tr>
+            <tr><td>Essay</td><td class="text-right font-semibold">5</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Tips -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-6 md:p-8 study-card">
+        <div class="w-12 h-12 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center text-2xl mb-4">💡</div>
+        <h2 class="text-xl font-bold text-slate-900">Exam Tips</h2>
+        <ul class="mt-4 space-y-2 text-slate-600 text-sm list-disc pl-5">
+          <li>Read the question carefully and note the marks allotted.</li>
+          <li>For 1-mark objective questions, be precise.</li>
+          <li>For 2-mark short answers, give 2-3 clear points.</li>
+          <li>For 3-mark brief answers, explain with examples.</li>
+          <li>For 5-mark essays, write an introduction, body and conclusion.</li>
+          <li>Manage time: attempt all objective questions first.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
